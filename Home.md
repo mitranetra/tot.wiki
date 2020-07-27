@@ -1,6 +1,6 @@
 # Training of Trainers Mitra Netra
 ## Silabus
-1. [Prerequisites](https://github.com/mitranetra/tot/wiki/01-Prerequisites)
+1. [Prerequisite](https://github.com/mitranetra/tot/wiki/01-Prerequisite)
 2. [HTML](https://github.com/mitranetra/tot/wiki/02-HTML)
 3. [CSS](https://github.com/mitranetra/tot/wiki/03-CSS)
 4. [JavaScript](https://github.com/mitranetra/tot/wiki/04-JavaScript)
@@ -10,4 +10,4 @@
 8. [Firebase](https://github.com/mitranetra/tot/wiki/08-Firebase)
 9. [GitHub](https://github.com/mitranetra/tot/wiki/09-GitHub)
 10. [Project](https://github.com/mitranetra/tot/wiki/10-Project)
-11. [Certifications](https://github.com/mitranetra/tot/wiki/11-Certifications)
+11. [Certification](https://github.com/mitranetra/tot/wiki/11-Certification)
